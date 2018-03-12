@@ -1,3 +1,5 @@
+http://jsfiddle.net/6MLaR/32/
+
 Price:	   2,999.00
 
 LS1203 SPECIFICATIONS
