@@ -133,3 +133,63 @@ public class aadharcard
     }
 
 Thank You,
+
+
+--------------------------------
+
+<script language="javascript" type="text/javascript">
+
+    function PrintPage() {
+
+        var printContent = document.getElementById('<%= pnlGridView.ClientID %>');
+
+        var printWindow = window.open("All Records", "Print Panel", 'left=50000,top=50000,width=0,height=0');
+
+        printWindow.document.write(printContent.innerHTML);
+
+        printWindow.document.close();
+
+        printWindow.focus();
+
+        printWindow.print();
+
+    }
+
+</script>
+
+
+----------------------------
+
+<script language="javascript" type="text/javascript">
+        function PrintPage() {
+            var printContent = document.getElementById
+            ('<%= pnlGridView.ClientID %>');
+            var printWindow = window.open("All Records", 
+            "Print Panel", 'left=50000,top=50000,width=0,height=0');
+            printWindow.document.write(printContent.innerHTML);
+            printWindow.document.close();
+            printWindow.focus();
+            printWindow.print();
+        }
+    </script>
+
+
+-----------------------
+
+<script>
+        function doPrint()
+        {
+            var prtContent = document.getElementById('<%= GridView1.ClientID %>');
+            prtContent.border = 0; //set no border here
+            var WinPrint = window.open('','','left=100,top=100,width=1000,height=1000,toolbar=0,scrollbars=1,status=0,resizable=1');
+            WinPrint.document.write(prtContent.outerHTML);
+            WinPrint.document.close();
+            WinPrint.focus();
+            WinPrint.print();
+            WinPrint.close();
+        }
+</script>
+
+--------------------------
+
+https://www.aspsnippets.com/Articles/Print-functionality-in-ASP.Net-GridView-control.aspx
